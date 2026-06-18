@@ -1,0 +1,19 @@
+# Simulator/build output
+work/
+transcript
+vsim.wlf
+modelsim.ini
+*.wlf
+*.log
+logs/*.csv
+logs/*.md
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
